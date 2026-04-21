@@ -15,7 +15,7 @@ I want to be a ~~human~~...
 7.Kasane Teto.  
 13.Kasane Teto.  
 42.Kasane Teto.  
-85.Kasane Teto.  
+64.Kasane Teto.  
 325.Kasane Teto.  
 ## Chapter 3
 :de:  
@@ -103,4 +103,13 @@ That we're livin' in... that virtual insanity...
        =%@M@M#@$-.=$@MM@@@M; %M%=
          ,:+$+-,/H#MMMMMMM@= =,
               =++%%%%+/:-.
+
+            APERTURE SCIENCE
+
+    “We do we must do, because we can”
 ```
+~~The Cake is A Lie!~~  
+~~The Cake is A Lie!~~  
+~~The Cake is A Lie!~~  
+~~The Cake is A Lie!~~  
+**I'm going to kill you and all the cake is gone.**
